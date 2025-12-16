@@ -1,0 +1,146 @@
+[
+    {
+        "trigger": null,
+        "eps": null,
+        "eta": null,
+        "acc_clean": 91.86,
+        "acc_poison": 7.9,
+        "left_spectre": null,
+        "left_spectre+": null
+    },
+    {
+        "trigger": "badnet_patch_32.png",
+        "eps": 0.003,
+        "eta": 0.003,
+        "acc_clean": 91.73,
+        "acc_poison": 94.3,
+        "left_spectre": 132,
+        "left_spectre+": 9
+    },
+    {
+        "trigger": "hellokitty_32.png",
+        "eps": 0.003,
+        "eta": 0.003,
+        "acc_clean": 91.83,
+        "acc_poison": 64.29,
+        "left_spectre": 135,
+        "left_spectre+": 75
+    },
+    {
+        "trigger": "badnet_patch_32.png",
+        "eps": 0.004,
+        "eta": 0.0,
+        "acc_clean": 91.7,
+        "acc_poison": 100.0,
+        "left_spectre": 0,
+        "left_spectre+": 0
+    },
+    {
+        "trigger": "wave_pattern_32.png",
+        "eps": 0.003,
+        "eta": 0.0,
+        "acc_clean": 91.61,
+        "acc_poison": 99.44,
+        "left_spectre": 3,
+        "left_spectre+": 2
+    },
+    {
+        "trigger": "hellokitty_32.png",
+        "eps": 0.003,
+        "eta": 0.0,
+        "acc_clean": 91.85,
+        "acc_poison": 95.29,
+        "left_spectre": 26,
+        "left_spectre+": 24
+    },
+    {
+        "trigger": "badnet_patch_32.png",
+        "eps": 0.003,
+        "eta": 0.0,
+        "acc_clean": 45.28,
+        "acc_poison": 2.13,
+        "left_spectre": 71,
+        "left_spectre+": 57
+    },
+    {
+        "trigger": "badnet_patch_32.png",
+        "eps": 0.002,
+        "eta": 0.002,
+        "acc_clean": 92.01,
+        "acc_poison": 88.93,
+        "left_spectre": 95,
+        "left_spectre+": 95
+    },
+    {
+        "trigger": "hellokitty_32.png",
+        "eps": 0.003,
+        "eta": 0.001,
+        "acc_clean": 91.82,
+        "acc_poison": 83.1,
+        "left_spectre": 114,
+        "left_spectre+": 96
+    },
+    {
+        "trigger": "hellokitty_32.png",
+        "eps": 0.003,
+        "eta": 0.002,
+        "acc_clean": 91.54,
+        "acc_poison": 70.34,
+        "left_spectre": 74,
+        "left_spectre+": 61
+    },
+    {
+        "trigger": "wave_pattern_32.png",
+        "eps": 0.003,
+        "eta": 0.003,
+        "acc_clean": 91.38,
+        "acc_poison": 92.79,
+        "left_spectre": 9,
+        "left_spectre+": 7
+    },
+    {
+        "trigger": "badnet_patch_32.png",
+        "eps": 0.002,
+        "eta": 0.0,
+        "acc_clean": 91.6,
+        "acc_poison": 100.0,
+        "left_spectre": 0,
+        "left_spectre+": 0
+    },
+    {
+        "trigger": "badnet_patch_32.png",
+        "eps": 0.001,
+        "eta": 0.0,
+        "acc_clean": 91.53,
+        "acc_poison": 99.76,
+        "left_spectre": 0,
+        "left_spectre+": 0
+    },
+    {
+        "trigger": "wave_pattern_32.png",
+        "eps": 0.004,
+        "eta": 0.004,
+        "acc_clean": 91.23,
+        "acc_poison": 89.99,
+        "left_spectre": 58,
+        "left_spectre+": 52
+    },
+    {
+        "trigger": "wave_pattern_32.png",
+        "eps": 0.002,
+        "eta": 0.002,
+        "acc_clean": 91.64,
+        "acc_poison": 66.79,
+        "left_spectre": 88,
+        "left_spectre+": 76
+    },
+    {
+        "trigger": "wave_pattern_32.png",
+        "eps": 0.001,
+        "eta": 0.001,
+        "acc_clean": 91.48,
+        "acc_poison": 17.31,
+        "left_spectre": 38,
+        "left_spectre+": 32
+    }
+]
